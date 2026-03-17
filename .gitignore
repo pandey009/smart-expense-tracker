@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Databases
+backend/expenses.db
+
+# VS Code
+.vscode/
+
+# OS generated
+.DS_Store
